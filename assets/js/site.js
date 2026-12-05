@@ -30,3 +30,10 @@ document.addEventListener("click", (e) => {
 chips.forEach((chip) =>
   chip.addEventListener("click", () => gtag("event", "select_content", { content_type: "gallery_filter", item_id: chip.dataset.filter }))
 );
+
+// Hero loop: respect reduced motion, tap to pause/play
+const heroVid = document.querySelector(".stack video");
+if (heroVid) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) heroVid.pause();
+  heroVid.addEventListener("click", () => (heroVid.paused ? heroVid.play() : heroVid.pause()));
+}
