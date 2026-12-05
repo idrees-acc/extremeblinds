@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://extremeblinds.in/</loc>
     <lastmod>2026-12-04</lastmod>
@@ -42,21 +42,5 @@
     <image:image>
       <image:loc>https://extremeblinds.in/assets/work/roller-sand-office.jpg</image:loc>
     </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://extremeblinds.in/assets/video/printed-koi-blind.webp</video:thumbnail_loc>
-      <video:title>Golden koi printed roller blind, living room install</video:title>
-      <video:description>A custom-printed roller blind with two golden koi fish, lowered over a sliding glass door in a Mumbai living room.</video:description>
-      <video:content_loc>https://extremeblinds.in/assets/video/printed-koi-blind.mp4</video:content_loc>
-      <video:duration>18</video:duration>
-      <video:publication_date>2026-12-04</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://extremeblinds.in/assets/video/printed-peacock-mandir-blind.webp</video:thumbnail_loc>
-      <video:title>Peacock printed roller blind beside a home mandir</video:title>
-      <video:description>A custom-printed roller blind showing a peacock on a palace balcony, pulled down beside a home mandir in Mumbai.</video:description>
-      <video:content_loc>https://extremeblinds.in/assets/video/printed-peacock-mandir-blind.mp4</video:content_loc>
-      <video:duration>21</video:duration>
-      <video:publication_date>2026-12-04</video:publication_date>
-    </video:video>
   </url>
 </urlset>
